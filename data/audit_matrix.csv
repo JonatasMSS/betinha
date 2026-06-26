@@ -1,0 +1,31 @@
+nome,fonte,area,linhas,colunas,tipos_dados,valores_ausentes,perc_ausentes,duplicatas,outliers,inconsistencia_formato,desbalanceamento_classes,nivel_documentacao,metadados
+Animal Crossing New Horizons Catalog,Kaggle,nao classificada,222,22,numerico,sim,4.85,nao,nao,nao,nao se aplica,parcial,sim
+Credit Card Fraud Detection,Kaggle,nao classificada,5000,31,numerico,nao,0.0,sim,nao,nao,nao se aplica,parcial,sim
+Netflix Movies and TV Shows,Kaggle,nao classificada,5000,12,numerico,sim,4.73,nao,nao,nao,nao se aplica,parcial,sim
+Video Game Sales,Kaggle,nao classificada,5000,11,numerico,sim,0.14,nao,nao,nao,nao se aplica,parcial,sim
+Novel Corona Virus 2019 Dataset,Kaggle,nao classificada,276,498,numerico,sim,0.14,nao,nao,nao,nao se aplica,parcial,sim
+FiveThirtyEight Comic Characters Dataset,Kaggle,nao classificada,5000,13,numerico,sim,16.15,nao,nao,nao,nao se aplica,parcial,sim
+Students Performance in Exams,Kaggle,nao classificada,1000,8,numerico,nao,0.0,nao,nao,nao,nao se aplica,parcial,sim
+Google Play Store Apps,Kaggle,nao classificada,5000,13,numerico,sim,0.32,sim,nao,nao,nao se aplica,parcial,sim
+Pima Indians Diabetes Database,Kaggle,nao classificada,768,9,numerico,nao,0.0,nao,nao,nao,nao se aplica,parcial,sim
+Iris Species,Kaggle,nao classificada,150,6,numerico,nao,0.0,nao,nao,nao,nao se aplica,parcial,sim
+Huge Stock Market Dataset,Kaggle,nao se aplica,nao se aplica,nao se aplica,nao se aplica,nao se aplica,nao se aplica,nao se aplica,nao se aplica,nao se aplica,nao se aplica,nao se aplica,nao se aplica
+World Happiness Report,Kaggle,nao classificada,158,12,numerico,nao,0.0,nao,nao,nao,nao se aplica,parcial,sim
+TMDB 5000 Movie Dataset,Kaggle,nao classificada,4803,4,numerico,nao,0.0,nao,nao,nao,nao se aplica,parcial,sim
+Brazilian E-Commerce Public Dataset by Olist,Kaggle,nao classificada,5000,5,numerico,nao,0.0,nao,nao,nao,nao se aplica,parcial,sim
+Bitcoin Historical Data,Kaggle,nao classificada,5000,6,numerico,nao,0.0,nao,nao,nao,nao se aplica,parcial,sim
+Breast Cancer Wisconsin (Diagnostic) Data Set,Kaggle,nao classificada,569,33,numerico,sim,3.03,nao,nao,nao,nao se aplica,parcial,sim
+Wine Reviews,Kaggle,nao classificada,5000,14,numerico,sim,11.28,nao,nao,nao,nao se aplica,parcial,sim
+Avocado Prices,Kaggle,nao classificada,5000,14,numerico,nao,0.0,nao,nao,nao,nao se aplica,parcial,sim
+Telco Customer Churn,Kaggle,nao classificada,5000,21,numerico,nao,0.0,nao,nao,nao,nao se aplica,parcial,sim
+Stroke Prediction Dataset,Kaggle,nao classificada,5000,12,numerico,sim,0.33,nao,nao,nao,nao se aplica,parcial,sim
+ Medical Cost Personal Datasets,Kaggle,nao classificada,1338,7,numerico,nao,0.0,sim,nao,nao,nao se aplica,parcial,sim
+Red Wine Quality,Kaggle,nao classificada,1599,12,numerico,nao,0.0,sim,nao,nao,nao se aplica,parcial,sim
+Fashion MNIST,Kaggle,nao classificada,5000,785,numerico,nao,0.0,nao,nao,nao,nao se aplica,parcial,sim
+Heart Failure Prediction Dataset,Kaggle,nao classificada,918,12,numerico,nao,0.0,nao,nao,nao,nao se aplica,parcial,sim
+Suicide Rates Overview 1985 to 2016 ,Kaggle,nao classificada,5000,12,numerico,sim,6.01,nao,nao,nao,nao se aplica,parcial,sim
+IBM HR Analytics Employee Attrition & Performance,Kaggle,nao classificada,1470,35,numerico,nao,0.0,nao,nao,nao,nao se aplica,parcial,sim
+Customer Personality Analysis,Kaggle,nao classificada,2240,1,numerico,nao,0.0,nao,nao,nao,nao se aplica,parcial,sim
+COVID-19 Dataset,Kaggle,nao classificada,187,15,numerico,nao,0.0,nao,nao,nao,nao se aplica,parcial,sim
+Pokemon with stats,Kaggle,nao classificada,800,13,numerico,sim,3.71,nao,nao,nao,nao se aplica,parcial,sim
+Hotel booking demand,Kaggle,nao classificada,5000,32,numerico,sim,3.45,sim,nao,nao,nao se aplica,parcial,sim
